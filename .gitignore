@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+Client/node_modules/
+Server/node_modules/
+
+# Build output
+dist/
+Client/dist/
+
+# Environment variables
+.env
+Server/.env
+Client/.env
+Client/.env.local
+.env.*
+!.env.example
+!Server/.env.example
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Office temp files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Local temp / test DB data, docs reports & submission zip bundle
+.mongo-data/
+tmp/
+docs/
+submission_ready/
+
+

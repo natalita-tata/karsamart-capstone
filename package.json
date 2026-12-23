@@ -1,0 +1,17 @@
+{
+  "name": "karsamart-capstone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KarsaMart — Platform E-Commerce MERN Stack (Capstone SmartBridge)",
+  "scripts": {
+    "install:all": "npm --prefix Server install && npm --prefix Client install",
+    "dev:server": "npm --prefix Server run dev",
+    "dev:client": "npm --prefix Client run dev",
+    "start": "node Server/server.js",
+    "build": "npm --prefix Client run build",
+    "seed": "npm --prefix Server run seed",
+    "seed:reset": "npm --prefix Server run seed:reset",
+    "check:server": "node scripts/check-server.mjs",
+    "test:security": "node scripts/security-qa.mjs"
+  }
+}
